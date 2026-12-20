@@ -1,0 +1,6 @@
+# Visitors may only reach the public folder (protects .env, database and code)
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?!public(/|$)) - [F,L]
+</IfModule>

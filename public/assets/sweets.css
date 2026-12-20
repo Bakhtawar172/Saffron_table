@@ -1,0 +1,53 @@
+/* Saffron Sweets — maroon / cream theme from the reference screenshots */
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#0d0d0d;font-family:'Source Sans 3','Source Sans Pro',system-ui,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}img{max-width:100%}[hidden]{display:none!important}
+.sh{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:#2a1a3d;padding:0 44px;height:98px;position:sticky;top:0;z-index:20}
+.sh-logo img{height:44px;width:auto;display:block}
+.sh nav{display:flex;gap:32px;color:#fff;font-weight:700;font-size:15.5px;letter-spacing:.02em}.sh nav a:hover{opacity:.75}
+.sh-cta{justify-self:end;display:inline-flex;align-items:center;gap:14px;height:58px;padding:0 22px;border:1px solid #fff;border-radius:12px;color:#fff;font-weight:700;font-size:15.5px;letter-spacing:.02em}.sh-cta:hover{background:#fff;color:#2a1a3d}.sh-cta:hover path{stroke:#2a1a3d}
+#sbm{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.s-cats{display:flex;justify-content:space-between;gap:26px;padding:62px 48px 0;max-width:1568px;margin:0 auto}
+.s-cats a{flex:1;min-width:0;text-align:center}.s-cats .circ{display:block;aspect-ratio:1/1;border-radius:50%;overflow:hidden;background:#eee}.s-cats img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.s-cats a:hover img{transform:scale(1.06)}
+.s-cats .lbl{display:block;margin-top:26px;font:400 20px/1.1 Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.02em;min-height:46px;padding:0 6px}
+.s-story{display:grid;grid-template-columns:1fr 508px;gap:56px;align-items:center;max-width:1568px;margin:0 auto;padding:116px 56px 70px 48px}
+.s-copy{text-align:center;max-width:720px;margin:0 auto}.s-kick{font-weight:700;font-size:15px;letter-spacing:.02em;margin-bottom:22px}
+.s-copy h1{font:500 clamp(36px,4vw,58px)/1.13 'Playfair Display',Georgia,serif;letter-spacing:-.045em;margin:0 0 28px}
+.s-copy p{font-size:20px;line-height:1.6;margin:0 0 40px}.s-link{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:15px;letter-spacing:.02em;padding-bottom:16px;border-bottom:1px solid #000}
+.s-slides{position:relative;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:#fff5ea}.s-slides .sl{position:absolute;inset:0;opacity:0;transition:opacity .8s}.s-slides .sl.on{opacity:1}.s-slides img{width:100%;height:100%;object-fit:cover;display:block}
+.s-dots{display:flex;justify-content:center;gap:22px;margin-top:26px}.s-dots i{width:9px;height:9px;border-radius:50%;background:#aaa}.s-dots i.on{background:#000}
+.s-shop{max-width:1568px;margin:0 auto;padding:40px 46px 110px;scroll-margin-top:100px}
+.s-shop h2{font:500 clamp(32px,3.4vw,48px)/1.1 'Playfair Display',Georgia,serif;letter-spacing:-.04em;text-align:center;margin:0 0 56px}
+.s-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-bottom:34px}
+.s-tabs button{height:54px;padding:0 20px;border:1px solid #cfcfcf;border-radius:16px;background:#fff;font:700 13px 'Source Sans 3',sans-serif;letter-spacing:.02em;color:#000;cursor:pointer;transition:.2s}.s-tabs button:hover{border-color:#2a1a3d}.s-tabs button.on{border-color:#2a1a3d;color:#2a1a3d}
+.s-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.s-item .tile{aspect-ratio:1/1;border-radius:18px;overflow:hidden;background:#fff5ea}.s-item .tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.s-item:hover .tile img{transform:scale(1.04)}
+.s-item h3{font:600 22px/1.25 'Playfair Display',Georgia,serif;letter-spacing:-.02em;margin:14px 0 4px}.s-item p{margin:0;color:#555;font-size:16px}
+.s-empty{text-align:center;color:#555;font-size:18px;padding:30px 0}.s-empty a{text-decoration:underline;color:#2a1a3d}
+.sf{background:#fff5ea;padding:100px 50px 0}.sf-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 40px;max-width:1568px;margin:0 auto;padding-bottom:30px;border-bottom:1px solid #d9d1c8}
+.sf-logo{width:310px;opacity:.9;display:block}.sf-l{display:flex;flex-direction:column;gap:14px;font-size:18px;line-height:1.55}.sf-l a:hover{text-decoration:underline}.sf-back{margin-top:18px;color:#2a1a3d;font-weight:600}
+.sf-copy{max-width:1568px;margin:0 auto;padding:30px 0 42px;color:#6b6b6b;font-size:17px}
+@media(max-width:1100px){.s-grid{grid-template-columns:repeat(2,1fr)}.s-cats{flex-wrap:wrap;justify-content:center}.s-cats a{flex:0 0 calc(25% - 20px)}.sh nav{gap:20px;font-size:14px}}
+@media(max-width:900px){.sh{grid-template-columns:1fr auto auto;padding:0 18px;height:76px}.sh-logo img{height:34px}.sh-cta{height:44px;padding:0 14px;font-size:14px}#sbm{display:block;margin-left:8px}
+ .sh nav{display:none;position:absolute;top:100%;left:0;right:0;background:#2a1a3d;flex-direction:column;gap:0;padding:0 18px 10px}.sh nav.open{display:flex}.sh nav a{padding:15px 0;border-top:1px solid rgba(255,255,255,.15)}
+ .s-story{grid-template-columns:1fr;padding:56px 18px 40px}.s-shop{padding:30px 18px 70px}.s-cats{padding:36px 18px 0}.s-cats a{flex:0 0 calc(33% - 12px)}.s-cats .lbl{font-size:14px}.sf{padding:56px 20px 0}.sf-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px 20px}.sf-logo{width:220px}}
+@media(max-width:560px){.s-grid{grid-template-columns:1fr 1fr;gap:14px}.s-item h3{font-size:17px}.s-tabs button{height:46px;padding:0 14px}}
+
+/* ---- Sweets ordering (cart, checkout) ---- */
+.sh-r{justify-self:end;display:flex;align-items:center;gap:18px}
+.sh-cart{position:relative;display:inline-flex;align-items:center;gap:6px;color:#fff}.sh-cart b{min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:#fff;color:#2a1a3d;font:700 13px/22px 'Source Sans 3',sans-serif;text-align:center}
+.noimg{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:#fff5ea;color:#2a1a3d;font:600 18px 'Playfair Display',Georgia,serif;text-align:center;padding:12px}
+.s-add{margin:12px 0 0}.s-add button,.s-btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 22px;border:1px solid #2a1a3d;border-radius:12px;background:#2a1a3d;color:#fff;font:700 13px 'Source Sans 3',sans-serif;letter-spacing:.04em;cursor:pointer;transition:.2s}.s-add button{width:100%}.s-add button:hover,.s-btn:hover{background:#fff;color:#2a1a3d}.s-add button:disabled{opacity:.6;cursor:wait}
+.s-btn.alt{background:#fff;color:#2a1a3d}.s-btn.alt:hover{background:#2a1a3d;color:#fff}
+.s-ask{display:inline-block;margin-top:10px;font-size:14px;color:#2a1a3d;text-decoration:underline}
+.s-flash{max-width:760px;margin:-20px auto 30px;padding:14px 18px;border:1px solid #d9c9b6;background:#fff5ea;border-radius:12px;text-align:center;font-size:17px}.s-flash a{color:#2a1a3d;font-weight:700;text-decoration:underline}
+.sc-page{max-width:980px;margin:0 auto;padding:64px 24px 110px;min-height:60vh}.sc-page h1{font:500 clamp(32px,3.4vw,48px)/1.1 'Playfair Display',Georgia,serif;letter-spacing:-.04em;text-align:center;margin:0 0 40px}
+.sc-ok{background:#eef6ee;border:1px solid #cfe3cf;color:#2c5a33;border-radius:14px;padding:22px;text-align:center;font-size:19px;margin-bottom:26px}
+.sc-err{background:#fbeceb;border:1px solid #efc7c3;color:#8e2c24;border-radius:12px;padding:14px 18px;margin-bottom:20px}
+.sc-tbl{width:100%;border-collapse:collapse}.sc-tbl td{padding:16px 8px;border-bottom:1px solid #e7dfd9;vertical-align:middle}.sc-tbl .nm{font:600 20px 'Playfair Display',Georgia,serif}.sc-tbl .pr{color:#666;font-size:15px}
+.sc-tbl img{width:72px;height:72px;object-fit:cover;border-radius:12px;display:block}.sc-qf{display:flex;gap:8px;align-items:center}.sc-qf input{width:70px;height:42px;border:1px solid #cfcfcf;border-radius:10px;padding:0 10px;font:600 16px 'Source Sans 3',sans-serif}
+.sc-x{background:none;border:1px solid #cfcfcf;border-radius:10px;width:42px;height:42px;cursor:pointer;font-size:16px}.sc-x:hover{border-color:#2a1a3d;color:#2a1a3d}
+.sc-total{text-align:right;font:600 30px 'Playfair Display',Georgia,serif;margin:26px 0 8px}
+.sc-form{display:grid;gap:14px;max-width:620px;margin:10px auto 0}.sc-form h3{font:600 26px 'Playfair Display',Georgia,serif;margin:30px 0 4px;text-align:center}
+.sc-form input,.sc-form select,.sc-form textarea{width:100%;border:1px solid #cfcfcf;border-radius:12px;padding:14px 16px;font:400 17px 'Source Sans 3',sans-serif;background:#fff}.sc-form textarea{min-height:90px;resize:vertical}.sc-form label{font-weight:700;font-size:14px;letter-spacing:.03em}
+.sc-center{text-align:center}.sc-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+@media(max-width:560px){.sh-r{gap:10px}.sc-tbl td{padding:12px 4px}.sc-tbl img{width:52px;height:52px}.sc-tbl .nm{font-size:17px}}

@@ -1,0 +1,12 @@
+/* SAFFRON TABLE shared operations design system */
+:root{--ops-bg:#08090b;--ops-panel:#121519;--ops-panel-2:#171c22;--ops-line:#2a3038;--ops-muted:#a3adb8;--ops-gold:#d8b477;--ops-green:#55b58b;--ops-red:#d66b64}
+body{background:var(--ops-bg)!important;color:#f5f6f7!important;font-family:'DM Sans',Inter,Arial,sans-serif!important}
+.ops-back{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #59616a;border-radius:30px;color:#f5f6f7;text-decoration:none;font-size:13px;font-weight:700;transition:.2s;background:#171b20}
+.ops-back:hover{border-color:var(--ops-gold);color:var(--ops-gold);transform:translateY(-1px)}
+.top{background:#101318!important;border-bottom:1px solid var(--ops-line)!important}
+.stat,.column,.order,.card,.panel,.side-card,.track-card{background:var(--ops-panel)!important;border-color:var(--ops-line)!important;color:#f5f6f7}
+.stat span,.meta,.muted,.sub,.empty,.small{color:var(--ops-muted)!important}
+input,select,textarea{background:#0b0e12!important;color:#f5f6f7!important;border-color:#39424c!important}
+button,.btn{transition:filter .2s,transform .2s}button:hover,.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.adm{background:var(--ops-bg)}.adm aside{background:#101318!important;border-right:1px solid var(--ops-line)}.adm aside a{color:#e8ebef}.adm aside a:hover{background:#222830!important}.adm main{background:var(--ops-bg)}
+@media(max-width:760px){.ops-back{padding:8px 11px;font-size:12px}}

@@ -1,0 +1,3 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>{{ $title }}</title><link rel="stylesheet" href="{{ asset('assets/style.css') }}"></head><body>
+<div class="wrap narrow"><h1>{{ $heading }}</h1>@if($sub)<p>{{ $sub }}</p>@endif @if($err)<p class="ok" style="background:#3a1212;border-color:#a33">{{ $err }}</p>@endif
+<form method="post" action="{{ $action }}">@csrf<input name="pin" type="password" inputmode="numeric" placeholder="{{ $placeholder }}" required autofocus><button class="pill solid">{{ $button }}</button></form></div></body></html>

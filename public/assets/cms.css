@@ -1,0 +1,29 @@
+/* Website editor (slideshow, text blocks, announcement bar) */
+.cms-announce{background:#d8b477;color:#111;text-align:center;padding:9px 16px;font:600 13px/1.3 'DM Sans',Arial,sans-serif}
+.cms-announce a{color:#111;text-decoration:underline}
+.cms-slider{position:relative;width:100%;height:clamp(320px,62vh,620px);overflow:hidden;background:#000}
+.cms-slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;pointer-events:none}
+.cms-slide.on{opacity:1;pointer-events:auto}
+.cms-slide img{width:100%;height:100%;object-fit:cover;display:block}
+.cms-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.65),rgba(0,0,0,.05) 70%)}
+.cms-cap{position:absolute;z-index:2;left:6%;right:6%;bottom:14%;max-width:640px;color:#fff}
+.cms-cap h2{font-size:clamp(26px,4.4vw,54px);font-weight:400;line-height:1.05;margin:0 0 12px;text-transform:uppercase}
+.cms-cap p{font-size:clamp(14px,1.6vw,19px);margin:0 0 20px}
+.cms-nav{position:absolute;z-index:3;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.45);color:#fff;border:0;width:44px;height:44px;border-radius:50%;font-size:28px;line-height:1;cursor:pointer}
+.cms-nav.prev{left:14px}.cms-nav.next{right:14px}.cms-nav:hover{background:rgba(0,0,0,.7)}
+.cms-dots{position:absolute;z-index:3;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:8px}
+.cms-dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.5);cursor:pointer;padding:0}.cms-dots button.on{background:#fff}
+.cms-block{padding:48px 0}
+.cms-block .hm-h2{margin-bottom:18px}
+.cms-body{font-size:16px;line-height:1.55;max-width:900px}
+.cms-body h2,.cms-body h3{margin:.6em 0 .3em}
+.cms-body img{max-width:100%;height:auto}
+.cms-al-center{text-align:center}.cms-al-center .cms-body{margin-left:auto;margin-right:auto}
+.cms-al-right{text-align:right}.cms-al-right .cms-body{margin-left:auto}
+.cms-light{background:#f6f1ec;color:#1b1b1b}
+.cms-dark{background:#14161a;color:#f3f3f3}
+.cms-gold{background:#d8b477;color:#111}
+.cms-light a{color:#8a5a14}.cms-gold a{color:#111}
+.cms-foot{text-align:center;color:#cfcfcf;font-size:13px;padding:0 20px 24px}
+@media(max-width:600px){.cms-cap{bottom:18%}.cms-nav{width:36px;height:36px;font-size:22px}}
+.hm-qs details .cms-faq-a{padding:0 0 18px;line-height:1.55}.hm-qs details .cms-faq-a p{margin:0 0 8px}
